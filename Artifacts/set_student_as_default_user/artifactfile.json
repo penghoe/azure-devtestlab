@@ -1,0 +1,16 @@
+{
+    "title": "Set Student as Default RDP User",
+    "description": "Sets 'Student' as the last logged-in user and optionally disables other local accounts.",
+    "publisher": "DevTestLab",
+    "tags": [
+        "RDP",
+        "User",
+        "Registry",
+        "Customization"
+    ],
+    "targetOsType": "Windows",
+    "type": "CustomScript",
+    "runCommand": {
+        "commandToExecute": "powershell.exe -ExecutionPolicy bypass -File scripts\\set_student_user.ps1"
+    }
+}
