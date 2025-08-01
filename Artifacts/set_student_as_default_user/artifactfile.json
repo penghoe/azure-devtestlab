@@ -11,6 +11,6 @@
     "targetOsType": "Windows",
     "type": "CustomScript",
     "runCommand": {
-        "commandToExecute": "powershell.exe -ExecutionPolicy bypass -File scripts\\set_student_user.ps1"
+        "commandToExecute": "powershell.exe -ExecutionPolicy bypass -File set_student_as_default_user\\scripts\\set_student_user.ps1"
     }
 }
